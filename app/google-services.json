@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "809164205238",
+    "project_id": "lab8-login-orderemail",
+    "storage_bucket": "lab8-login-orderemail.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809164205238:android:bc461df5c19c358c7a0a17",
+        "android_client_info": {
+          "package_name": "com.example.lab8loginorderemail"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApxTjUFH81uFascSEeMdmMD8rfGWMNark"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
